@@ -1,13 +1,13 @@
 {
   "version": "V25.1.0",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "trafficLight": "GELB",
   "state": "STRUKTURELLE VERBESSERUNG",
-  "acwi": 1091.745844,
-  "sma200": 1098.2939780999995,
-  "distance": -0.5962095969357403,
-  "vix": 18.46,
-  "vixChange": 0.43525571273123964,
+  "acwi": 1078.0509,
+  "sma200": 1098.4193825999996,
+  "distance": -1.8543447905832375,
+  "vix": 21.67,
+  "vixChange": 17.388949079089926,
   "historicalReference": {
     "found": false
   }
