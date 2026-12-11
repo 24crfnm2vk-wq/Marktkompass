@@ -1,13 +1,13 @@
 {
   "version": "V25.1.0",
-  "date": "2026-12-08",
-  "trafficLight": "GELB",
-  "state": "STABILISIERUNG",
-  "acwi": 1072.235547,
-  "sma200": 1098.6307893649996,
-  "distance": -2.402558040472892,
-  "vix": 21.83,
-  "vixChange": -6.14789337919176,
+  "date": "2026-12-10",
+  "trafficLight": "ROT",
+  "state": "STRESS",
+  "acwi": 1047.289756,
+  "sma200": 1098.6232507399995,
+  "distance": -4.672529432216454,
+  "vix": 26.23,
+  "vixChange": 26.531596719729862,
   "historicalReference": {
     "found": false
   }
